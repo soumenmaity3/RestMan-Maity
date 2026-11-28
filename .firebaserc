@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "restman-901ac"
+  },
+  "targets": {
+    "restman-901ac": {
+      "hosting": {
+        "production": [
+          "restman-maity"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
