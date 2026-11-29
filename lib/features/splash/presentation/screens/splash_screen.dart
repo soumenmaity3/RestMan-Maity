@@ -1,21 +1,14 @@
 import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:restman_maity/core/constants/app_color.dart';
 import 'package:restman_maity/core/constants/app_constants.dart';
 import 'package:restman_maity/features/monitoring/presentation/screens/dashboard_screen.dart';
 
-/// Animated Splash Screen for RestMan.
-/// Displays app branding, logo, and title with smooth entrance animations,
-/// then transitions seamlessly to the main application interface.
 class SplashScreen extends StatefulWidget {
-  /// Target widget to navigate to after splash completion.
-  /// Defaults to [DashboardScreen].
   final Widget? nextScreen;
-
-  /// Duration to display the splash screen before navigating.
   final Duration duration;
 
-  /// Optional callback invoked when initialization completes before navigation.
   final Future<void> Function()? onInitialize;
 
   const SplashScreen({
@@ -64,15 +57,13 @@ class _SplashScreenState extends State<SplashScreen>
       ),
     );
 
-    _slideAnimation = Tween<Offset>(
-      begin: const Offset(0, 0.3),
-      end: Offset.zero,
-    ).animate(
-      CurvedAnimation(
-        parent: _animationController,
-        curve: const Interval(0.2, 0.8, curve: Curves.easeOutCubic),
-      ),
-    );
+    _slideAnimation =
+        Tween<Offset>(begin: const Offset(0, 0.3), end: Offset.zero).animate(
+          CurvedAnimation(
+            parent: _animationController,
+            curve: const Interval(0.2, 0.8, curve: Curves.easeOutCubic),
+          ),
+        );
 
     _progressAnimation = CurvedAnimation(
       parent: _animationController,
@@ -116,10 +107,7 @@ class _SplashScreenState extends State<SplashScreen>
             parent: animation,
             curve: Curves.easeInOut,
           );
-          return FadeTransition(
-            opacity: fade,
-            child: child,
-          );
+          return FadeTransition(opacity: fade, child: child);
         },
         transitionDuration: const Duration(milliseconds: 500),
       ),
@@ -136,7 +124,9 @@ class _SplashScreenState extends State<SplashScreen>
   @override
   Widget build(BuildContext context) {
     final isDark = Theme.of(context).brightness == Brightness.dark;
-    final backgroundColor = isDark ? AppColor.darkBackground : AppColor.background;
+    final backgroundColor = isDark
+        ? AppColor.darkBackground
+        : AppColor.background;
     final surfaceColor = isDark ? AppColor.darkSurface : AppColor.surface;
     final primaryColor = isDark ? AppColor.darkPrimary : AppColor.primary;
     final textColor = isDark ? AppColor.darkText : AppColor.text;
@@ -264,11 +254,17 @@ class _SplashScreenState extends State<SplashScreen>
                           animation: _progressAnimation,
                           builder: (context, child) {
                             return ClipRRect(
-                              borderRadius: BorderRadius.circular(AppRadius.pill),
+                              borderRadius: BorderRadius.circular(
+                                AppRadius.pill,
+                              ),
                               child: LinearProgressIndicator(
                                 value: _progressAnimation.value,
-                                backgroundColor: primaryColor.withValues(alpha: 0.12),
-                                valueColor: AlwaysStoppedAnimation<Color>(primaryColor),
+                                backgroundColor: primaryColor.withValues(
+                                  alpha: 0.12,
+                                ),
+                                valueColor: AlwaysStoppedAnimation<Color>(
+                                  primaryColor,
+                                ),
                                 minHeight: 4,
                               ),
                             );
