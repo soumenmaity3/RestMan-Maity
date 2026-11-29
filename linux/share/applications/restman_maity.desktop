@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=RestMan
+Comment=RestMan REST API client.
+Exec=RestMan
+Icon=restman_maity
+Terminal=false
+Type=Application
+Categories=Utility;
+StartupWMClass=com.example.restman_maity

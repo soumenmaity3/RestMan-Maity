@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:window_manager/window_manager.dart';
 
-import 'features/monitoring/presentation/screens/dashboard_screen.dart';
+import 'features/splash/presentation/screens/splash_screen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -27,13 +27,13 @@ class RestManMaityApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'restman_maity',
+      title: 'RestMan',
       scrollBehavior: const MaterialScrollBehavior().copyWith(scrollbars: false),
       themeMode: ThemeMode.system,
       darkTheme: darkTheme,
       theme: lightTheme,
       debugShowCheckedModeBanner: false,
-      home: DashboardScreen(),
+      home: const SplashScreen(),
     );
   }
 }

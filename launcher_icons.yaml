@@ -1,0 +1,32 @@
+launcher_icons:
+  image_path: assets/restman_icon.png
+
+  android:
+    generate: true
+    adaptive_icon_background: "#08284C"
+    adaptive_icon_foreground: assets/restman_icon.png
+    adaptive_icon_foreground_inset: 0
+
+  ios:
+    generate: true
+    remove_alpha: true
+    background_color: "#08284C"
+
+  web:
+    generate: true
+    image_path: assets/restman_icon.png
+    background_color: "#08284C"
+    theme_color_light: "#08284C"
+    theme_color_dark: "#08284C"
+
+  windows:
+    generate: true
+    image_path: assets/restman_icon.png
+
+  macos:
+    generate: true
+    image_path: assets/restman_icon.png
+
+  linux:
+    generate: true
+    image_path: assets/restman_icon.png

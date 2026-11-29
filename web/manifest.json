@@ -1,11 +1,10 @@
 {
-    "name": "restman_maity",
-    "short_name": "restman_maity",
+    "name": "RestMan",
+    "short_name": "RestMan",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#08284C",
+    "description": "RestMan REST API client.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
@@ -33,4 +32,3 @@
         }
     ]
 }
-
